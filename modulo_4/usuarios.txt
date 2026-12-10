@@ -1,0 +1,3 @@
+Usuario: Usuario_1 | Nombre: Marco | Correo: marco@example.com | Edad: 22
+Usuario: Usuario_2 | Nombre: Alba | Correo: alba@example.com | Edad: 30
+Usuario: Usuario_3 | Nombre: Alonso | Correo: alonso@example.com | Edad: 19
